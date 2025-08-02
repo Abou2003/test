@@ -1,0 +1,488 @@
+.custom-Iphone {
+  font-size: 70px;
+}
+
+.Learn {
+  background-color: blue;
+  padding: 20px;
+  /* color: aquamarine; */
+  width: 15%;
+  border-radius: 22px;
+  margin-left: 34em;
+  text-align: center;
+}
+
+.mett {
+  font-size: 20px;
+  margin-left: 20px;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 26px;
+}
+
+.headd {
+  margin-bottom: 20em;
+}
+
+.lsop {
+  /* display: flex; */
+  /* margin-left: 31em; */
+  /* margin-top: 1.5em; */
+  gap: 1em;
+}
+
+.btn {
+  border-radius: 20px;
+  width: 15%;
+  height: 46px;
+}
+
+#builtt {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 30px;
+}
+
+.Shop {
+  margin-left: 33em;
+}
+
+/* Partie Image Bluetooph */
+
+.Shop {
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.Shop:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}
+
+.background-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* Couvre tout l'espace */
+}
+
+.overlay-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+  display: flex;
+  align-items: flex-end;
+  gap: 15px;
+}
+
+.logo {
+  width: 20%;
+  /* Taille du logo */
+  height: auto;
+}
+
+.text-content {
+  color: white;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.text-content h2 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.text-content p {
+  margin: 5px 0 0;
+  font-size: 1rem;
+}
+
+
+
+
+/* 6 imaes superposes */
+.product-card {
+  overflow: hidden;
+}
+
+.object-fit-cover {
+  object-fit: cover;
+}
+
+/* Effet de fondu en bas pour améliorer la lisibilité */
+.product-card::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 30%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+}
+
+
+
+/* Zéro espace parasite autour de tout */
+html,
+body,
+.container-fluid,
+.row {
+  margin: 0;
+  padding: 0;
+}
+
+.product-card {
+  position: relative;
+  height: 120vh;
+  overflow: hidden;
+}
+
+.product-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.texteBas {
+  margin-top: 9.8em;
+  text-align: center;
+  font-size: 25px;
+  background: linear-gradient(to right, rgb(177, 235, 5),rgba(218, 0, 207, 0.8));
+  /* -webkit-background-clip: text; */
+  -webkit-text-fill-color: transparent;
+}
+.texteBas2 {
+  margin-top: 11em;
+  text-align: center;
+  font-size: 25px;
+    background: linear-gradient(to right, rgb(177, 235, 5),rgba(218, 0, 207, 0.8));
+  /* -webkit-background-clip: text; */
+  -webkit-text-fill-color: transparent;
+}
+
+/* Partie carousel */
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #000; /* Couleur du point */
+  }
+
+  .carousel-indicators .active {
+    background-color: #007bff; /* Couleur du point actif */
+  }
+
+  .carousel-caption-left {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    text-align: left;
+  }
+  
+  .carousel-item img {
+    max-height: 90%; /* par exemple */
+    object-fit: cover;  /* pour garder un bon cadrage */
+    height: 30em;
+    width: 100%;
+  }
+  .btn-sm{
+    width: 80%;
+    margin-left: 10em;
+   }
+   
+    .carousel-inner {
+            overflow: visible;
+            border-radius: 20px;
+            height: 90vh;
+        }
+
+  /* slide mini-card */
+    .slider-container {
+      overflow: hidden;
+      background-color: #f8f9fa;
+      padding: 30px 0;
+    }
+
+    .slider-track {
+      display: flex;
+      width: calc(240px * 12); /* Ajuste selon le nombre de cartes */
+      animation: scroll 25s linear infinite;
+    }
+
+    .slider-item {
+      flex: 0 0 240px; /* Largeur augmentée */
+      margin-right: 20px;
+      border-radius: 16px;
+      overflow: hidden;
+      position: relative;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      background-color: #fff;
+    }
+
+    .slider-item img {
+      width: 100%;
+      height: 180px; /* Hauteur augmentée pour un rectangle */
+      object-fit: cover;
+    }
+
+    .slider-item .caption {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.6);
+      color: #fff;
+      font-size: 15px;
+      padding: 8px 0;
+      font-weight: 500;
+    }
+
+    /* @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    } */
+     /* @keyframes bounce {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-100px);
+      background-color: dodgerblue;
+    }
+  } */
+   /* Ajoutez dans test.css
+@keyframes navbarFade {
+  from { background-color: rgba(255,255,255,0.9); }
+  to { background-color: rgba(255,255,255,1); }
+}
+
+.apple-navbar {
+  animation: navbarFade 0.5s ease-out forwards;
+}
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.btn-primary {
+  animation: pulse 2s infinite;
+}
+
+.btn-primary:hover {
+  animation: none;
+  transform: scale(1.05);
+}
+@keyframes rainbowFade {
+  0% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+.custom-Iphone {
+  animation: rainbowFade 2s alternate infinite;
+}
+@keyframes cardEntrance {
+  from { 
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to { 
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.product-card {
+  animation: cardEntrance 0.8s ease-out forwards;
+  animation-delay: calc(var(--order) * 0.1s);
+}
+@keyframes slideIn {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+.carousel-item {
+  animation: slideIn 0.8s ease-out;
+}
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-100% + 100vw)); }
+}
+
+.slider-track {
+  animation: scroll 30s linear infinite;
+}
+
+.slider-track:hover {
+  animation-play-state: paused;
+}
+@keyframes linkUnderline {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+footer a {
+  position: relative;
+}
+
+footer a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+footer a:hover::after {
+  animation: linkUnderline 0.3s forwards;
+} */
+
+/* Animations Principales */
+@keyframes navbarFade {
+  from { background-color: rgba(255,255,255,0.9); }
+  to { background-color: rgba(255,255,255,1); }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+@keyframes rainbowFade {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes cardEntrance {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-240px * 6)); }
+}
+
+/* Application des Animations */
+.apple-navbar {
+  animation: navbarFade 0.5s ease-out forwards;
+  will-change: background-color;
+}
+
+.btn.btn-primary {
+  animation: pulse 1.5s infinite ease-in-out;
+  transform: translateZ(0);
+}
+
+.btn.btn-primary:hover {
+  animation: none;
+  transform: scale(1.05);
+}
+
+.custom-Iphone {
+  display: inline-block;
+  background: linear-gradient(90deg, #ff3b30, #ff9500, #ffcc00, #34c759, #007aff, #5856d6, #af52de);
+  background-size: 400% 400%;
+  animation: rainbowFade 3s ease infinite;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.product-card {
+  opacity: 0;
+  animation: cardEntrance 0.8s ease-out forwards;
+  animation-delay: calc(var(--order) * 0.1s);
+  will-change: transform, opacity;
+}
+
+.slider-track {
+  animation: scroll 40s linear infinite;
+  width: calc(240px * 12);
+}
+
+.slider-track:hover {
+  animation-play-state: paused;
+}
+
+/* Styles de Base Existant (optimisés) */
+.custom-Iphone {
+  font-size: 70px;
+}
+
+.Learn {
+  background-color: blue;
+  padding: 20px;
+  width: 15%;
+  border-radius: 22px;
+  margin-left: 34em;
+  text-align: center;
+}
+
+.mett {
+  font-size: 26px;
+  margin-left: 20px;
+  font-weight: 600;
+}
+
+/* ... (conservez vos autres styles existants) ... */
+
+/* Optimisations des Performances */
+* {
+  backface-visibility: hidden;
+}
+
+.product-card, .btn-primary, .custom-Iphone {
+  transform: translateZ(0);
+}
+
+/* Debug Temporaire */
+.debug-animations * {
+  outline: 1px solid rgba(255,0,0,0.2) !important;
+}
+.animate-fadeIn {
+  animation: fadeIn 1s forwards !important;
+}
+/* ANIMATIONS DE BASE - À METTEN EN HAUT DE VOTRE FICHIER CSS */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+/* APPLICATIONS DES ANIMATIONS */
+.animate-on-scroll {
+  opacity: 0;
+  transition: all 0.6s ease-out;
+}
+
+.animate-pulse {
+  animation: pulse 2s infinite;
+}
+
+.animate-fadeIn {
+  animation: fadeIn 1s forwards;
+}
+
+/* OPTIMISATIONS */
+.animated-element {
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+}
+.animate-fadeIn {
+  animation: fadeIn 1s forwards !important;
+}
